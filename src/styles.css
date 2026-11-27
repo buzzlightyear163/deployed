@@ -2129,7 +2129,7 @@ textarea.input {
 }
 .bcard {
   display: grid;
-  grid-template-columns: 210px minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 0.8fr);
+  grid-template-columns: 236px minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 0.8fr);
   border: 1px solid rgba(var(--pass-rgb), 0.38);
   border-radius: 14px;
   background: linear-gradient(90deg, rgba(var(--pass-rgb), 0.07), transparent 40%), var(--card);
@@ -2245,6 +2245,7 @@ textarea.input {
   gap: 20px;
 }
 .chart-panel {
+  background: var(--card);
   overflow: hidden;
   height: 460px;
 }
