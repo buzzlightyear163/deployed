@@ -1,0 +1,8 @@
+node_modules
+dist
+.vercel
+.env*
+.api-build
+brand/
+qa/
+__pycache__/
