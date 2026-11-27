@@ -1,26 +1,28 @@
-/* DEPLOYED. A build console at night: green-black ground, one deploy green,
+/* DEPLOYED. A build console at night: blue-black ground, one cobalt deploy blue,
    commit hashes and program addresses always in view. */
 :root {
-  --bg: #060907;
-  --bg2: #090d0b;
-  --card: #0c120f;
-  --card2: #111915;
-  --card3: #17211b;
-  --line: rgba(196, 255, 218, 0.075);
-  --line2: rgba(196, 255, 218, 0.13);
-  --line3: rgba(196, 255, 218, 0.22);
-  --text: #e7f0e9;
-  --soft: #b6c5ba;
-  --muted: #7f8f84;
-  --dim: #536158;
-  --brand: #36ee88;
-  --pass: #36ee88;
-  --pass-2: #a9ffd0;
-  --pass-rgb: 54, 238, 136;
-  --pass-ink: #02140a;
+  --bg: #05070c;
+  --bg2: #080b12;
+  --card: #0b0f18;
+  --card2: #10151f;
+  --card3: #161c29;
+  --line: rgba(200, 214, 255, 0.075);
+  --line2: rgba(200, 214, 255, 0.13);
+  --line3: rgba(200, 214, 255, 0.22);
+  --text: #e8ecf5;
+  --soft: #b4bdd0;
+  --muted: #7d879c;
+  --dim: #525b70;
+  --brand: #5b8cff;
+  --pass: #5b8cff;
+  --pass-2: #c3d3ff;
+  --pass-rgb: 91, 140, 255;
+  --pass-btn: #3d6bff;
+  --pass-btn-hover: #5580ff;
+  --pass-ink: #ffffff;
   --run: #f3cd4e;
   --fail: #ff6158;
-  --hdr: rgba(6, 9, 7, 0.82);
+  --hdr: rgba(5, 7, 12, 0.82);
   --display: "Funnel Display Variable", "Funnel Display", system-ui, sans-serif;
   --sans: "Funnel Sans Variable", "Funnel Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "Commit Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -139,12 +141,12 @@ em {
   white-space: nowrap;
 }
 .btn-primary {
-  background: var(--pass);
+  background: var(--pass-btn);
   color: var(--pass-ink);
   box-shadow: 0 0 0 1px rgba(var(--pass-rgb), 0.6), 0 10px 30px -10px rgba(var(--pass-rgb), 0.55);
 }
 .btn-primary:hover {
-  background: #5df59f;
+  background: var(--pass-btn-hover);
   transform: translateY(-1px);
 }
 .btn-primary:disabled {
@@ -155,13 +157,13 @@ em {
   transform: none;
 }
 .btn-ghost {
-  background: rgba(196, 255, 218, 0.03);
+  background: rgba(200, 214, 255, 0.03);
   border-color: var(--line2);
   color: var(--text);
 }
 .btn-ghost:hover {
   border-color: var(--line3);
-  background: rgba(196, 255, 218, 0.06);
+  background: rgba(200, 214, 255, 0.06);
 }
 .btn-primary.wide,
 .btn-ghost.wide {
@@ -275,11 +277,11 @@ em {
 }
 .nav-a:hover {
   color: var(--text);
-  background: rgba(196, 255, 218, 0.04);
+  background: rgba(200, 214, 255, 0.04);
 }
 .nav-a.on {
   color: var(--text);
-  background: rgba(196, 255, 218, 0.06);
+  background: rgba(200, 214, 255, 0.06);
 }
 .nav-token {
   font-family: var(--mono);
@@ -383,7 +385,7 @@ em {
   padding: 7px 14px;
   border: 1px solid var(--line2);
   border-radius: 999px;
-  background: rgba(12, 18, 15, 0.7);
+  background: rgba(11, 15, 24, 0.7);
   margin-bottom: 22px;
 }
 .hm-live {
@@ -429,8 +431,8 @@ em {
   text-align: left;
   border: 1px solid var(--line2);
   border-radius: 14px;
-  background: linear-gradient(180deg, rgba(17, 25, 21, 0.96), rgba(9, 13, 11, 0.98));
-  box-shadow: 0 1px 0 rgba(196, 255, 218, 0.06) inset, 0 40px 90px -40px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(0, 0, 0, 0.6);
+  background: linear-gradient(180deg, rgba(16, 21, 32, 0.96), rgba(8, 11, 18, 0.98));
+  box-shadow: 0 1px 0 rgba(200, 214, 255, 0.06) inset, 0 40px 90px -40px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(0, 0, 0, 0.6);
   overflow: hidden;
 }
 .con-bar {
@@ -440,7 +442,7 @@ em {
   height: 46px;
   padding: 0 16px;
   border-bottom: 1px solid var(--line);
-  background: rgba(6, 9, 7, 0.55);
+  background: rgba(5, 7, 12, 0.55);
 }
 .con-tab {
   white-space: nowrap;
@@ -549,7 +551,7 @@ em {
   letter-spacing: 0.02em;
   padding: 3px 8px;
   border-radius: 999px;
-  background: var(--pass);
+  background: var(--pass-btn);
   color: var(--pass-ink);
 }
 .spin {
@@ -621,7 +623,7 @@ em {
 }
 .con-side {
   border-left: 1px solid var(--line);
-  background: rgba(6, 9, 7, 0.4);
+  background: rgba(5, 7, 12, 0.4);
   padding: 16px 14px;
   display: flex;
   flex-direction: column;
@@ -663,7 +665,7 @@ em {
   border-color: rgba(var(--pass-rgb), 0.3);
 }
 .cs-list a:hover {
-  background: rgba(196, 255, 218, 0.04);
+  background: rgba(200, 214, 255, 0.04);
 }
 .cs-id {
   display: flex;
@@ -701,7 +703,7 @@ em {
   border: 1px solid var(--line);
   border-radius: 12px;
   overflow: hidden;
-  background: rgba(9, 13, 11, 0.7);
+  background: rgba(8, 11, 18, 0.7);
 }
 .strip > div {
   display: flex;
@@ -789,7 +791,7 @@ a.addr:hover {
   vertical-align: middle;
 }
 .vtag.dim {
-  background: rgba(196, 255, 218, 0.05);
+  background: rgba(200, 214, 255, 0.05);
   color: var(--muted);
 }
 .vtag.warn {
@@ -982,7 +984,7 @@ a.addr:hover {
   position: fixed;
   inset: 0;
   z-index: 80;
-  background: rgba(2, 4, 3, 0.7);
+  background: rgba(2, 3, 6, 0.7);
   backdrop-filter: blur(6px);
   display: grid;
   place-items: center;
@@ -1274,7 +1276,7 @@ a.addr:hover {
   font-family: var(--mono);
   font-size: 11.5px;
   color: var(--pass-2);
-  background: rgba(6, 9, 7, 0.6);
+  background: rgba(5, 7, 12, 0.6);
   border: 1px solid var(--line);
   border-radius: 6px;
   padding: 8px 10px;
@@ -1422,7 +1424,7 @@ a.addr:hover {
   border-top: 0;
 }
 a.brow:hover {
-  background: rgba(196, 255, 218, 0.03);
+  background: rgba(200, 214, 255, 0.03);
 }
 .brow-head {
   font-size: 11px;
@@ -1431,7 +1433,7 @@ a.brow:hover {
   letter-spacing: 0.06em;
   padding-top: 11px;
   padding-bottom: 11px;
-  background: rgba(6, 9, 7, 0.45);
+  background: rgba(5, 7, 12, 0.45);
 }
 .brow-st {
   display: inline-flex;
@@ -1528,7 +1530,7 @@ a.brow:hover {
   padding: 56px 24px;
   border: 1px dashed var(--line2);
   border-radius: 14px;
-  background: rgba(12, 18, 15, 0.5);
+  background: rgba(11, 15, 24, 0.5);
 }
 .empty b {
   font-family: var(--display);
@@ -1854,7 +1856,7 @@ textarea.input {
   padding: 0;
   border: 1px solid var(--line);
   border-radius: 9px;
-  background: rgba(6, 9, 7, 0.55);
+  background: rgba(5, 7, 12, 0.55);
 }
 .cl {
   display: flex;
@@ -1999,7 +2001,7 @@ textarea.input {
   border-bottom: 1px solid var(--line);
   font-size: 12.5px;
   color: var(--soft);
-  background: rgba(6, 9, 7, 0.5);
+  background: rgba(5, 7, 12, 0.5);
 }
 .bprev.ok .bprev-h {
   color: var(--pass);
@@ -2149,7 +2151,7 @@ textarea.input {
   display: grid;
   place-items: center;
   border-radius: 12px;
-  background: var(--pass);
+  background: var(--pass-btn);
   color: var(--pass-ink);
   box-shadow: 0 0 30px -4px rgba(var(--pass-rgb), 0.7);
 }
@@ -2304,7 +2306,7 @@ textarea.input {
   padding: 12px;
   border-radius: 9px;
   border: 1px solid var(--line);
-  background: rgba(6, 9, 7, 0.5);
+  background: rgba(5, 7, 12, 0.5);
   margin-bottom: 18px;
 }
 .slc {

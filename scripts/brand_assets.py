@@ -7,9 +7,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUB = os.path.join(ROOT, "public")
 NM = os.path.join(ROOT, "node_modules")
 
-BG = "#060907"
-INK = "#e7f0e9"
-PASS = "#36ee88"
+BG = "#05070c"
+INK = "#e8ecf5"
+PASS = "#5b8cff"
 
 
 def glyph(ink=INK, accent=PASS):
@@ -37,22 +37,22 @@ def font_face():
 OG = """<html><head><style>{ff}
 *{{margin:0;box-sizing:border-box}}
 body{{width:1200px;height:630px;background:{bg};color:{ink};font-family:FS;overflow:hidden;position:relative}}
-body::before{{content:"";position:absolute;inset:0;background:radial-gradient(560px 360px at 78% 64%,rgba(54,238,136,.16),transparent 70%),linear-gradient(rgba(196,255,218,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(196,255,218,.06) 1px,transparent 1px);background-size:auto,56px 56px,56px 56px}}
+body::before{{content:"";position:absolute;inset:0;background:radial-gradient(560px 360px at 78% 64%,rgba(91,140,255,.16),transparent 70%),linear-gradient(rgba(200,214,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(200,214,255,.06) 1px,transparent 1px);background-size:auto,56px 56px,56px 56px}}
 .wm{{position:absolute;left:68px;top:58px;display:flex;align-items:center;gap:14px;font-family:FD;font-weight:750;font-size:34px;letter-spacing:-.035em}}
 h1{{position:absolute;left:66px;top:150px;font-family:FD;font-weight:760;font-size:100px;line-height:.9;letter-spacing:-.055em}}
-h1 em{{font-style:normal;color:{accent};text-shadow:0 0 40px rgba(54,238,136,.35)}}
-.sub{{position:absolute;left:70px;top:378px;width:470px;font-size:23px;line-height:1.4;color:#b6c5ba}}
-.foot{{position:absolute;left:70px;bottom:52px;font-family:CM;font-size:17px;color:#7f8f84;display:flex;gap:18px;align-items:center}}
+h1 em{{font-style:normal;color:{accent};text-shadow:0 0 40px rgba(91,140,255,.35)}}
+.sub{{position:absolute;left:70px;top:378px;width:470px;font-size:23px;line-height:1.4;color:#b4bdd0}}
+.foot{{position:absolute;left:70px;bottom:52px;font-family:CM;font-size:17px;color:#7d879c;display:flex;gap:18px;align-items:center}}
 .foot i{{width:9px;height:9px;border-radius:50%;background:{accent};box-shadow:0 0 12px {accent};display:inline-block}}
-.con{{position:absolute;right:56px;top:150px;width:540px;border:1px solid rgba(196,255,218,.16);border-radius:16px;background:linear-gradient(180deg,#111915,#090d0b);box-shadow:0 40px 90px -30px #000;overflow:hidden;font-family:CM}}
-.bar{{display:flex;align-items:center;gap:12px;height:50px;padding:0 18px;border-bottom:1px solid rgba(196,255,218,.08);font-size:15px;color:#b6c5ba}}
-.tab{{padding:6px 12px;border-radius:8px;background:#17211b;border:1px solid rgba(196,255,218,.13);color:{ink}}}
+.con{{position:absolute;right:56px;top:150px;width:540px;border:1px solid rgba(200,214,255,.16);border-radius:16px;background:linear-gradient(180deg,#10151f,#080b12);box-shadow:0 40px 90px -30px #000;overflow:hidden;font-family:CM}}
+.bar{{display:flex;align-items:center;gap:12px;height:50px;padding:0 18px;border-bottom:1px solid rgba(200,214,255,.08);font-size:15px;color:#b4bdd0}}
+.tab{{padding:6px 12px;border-radius:8px;background:#161c29;border:1px solid rgba(200,214,255,.13);color:{ink}}}
 .dot{{width:9px;height:9px;border-radius:50%;background:{accent};box-shadow:0 0 10px {accent}}}
-.ln{{display:grid;grid-template-columns:110px 1fr 30px;gap:12px;align-items:center;padding:15px 20px;border-top:1px dashed rgba(196,255,218,.12);font-size:16px}}
+.ln{{display:grid;grid-template-columns:110px 1fr 30px;gap:12px;align-items:center;padding:15px 20px;border-top:1px dashed rgba(200,214,255,.12);font-size:16px}}
 .ln:first-of-type{{border-top:0}}
-.k{{color:#7f8f84}} .v{{color:#a9ffd0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
-.ok{{width:26px;height:26px;border-radius:6px;background:rgba(54,238,136,.15);color:{accent};display:grid;place-items:center;font-weight:600}}
-.res{{margin:6px 20px 20px;padding:15px 16px;border-radius:9px;background:rgba(54,238,136,.08);border:1px solid rgba(54,238,136,.3);color:#a9ffd0;font-size:16px}}
+.k{{color:#7d879c}} .v{{color:#c3d3ff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.ok{{width:26px;height:26px;border-radius:6px;background:rgba(91,140,255,.15);color:{accent};display:grid;place-items:center;font-weight:600}}
+.res{{margin:6px 20px 20px;padding:15px 16px;border-radius:9px;background:rgba(91,140,255,.08);border:1px solid rgba(91,140,255,.3);color:#c3d3ff;font-size:16px}}
 </style></head><body>
 <div class="wm"><svg width="42" height="42" viewBox="0 0 64 64">{g}</svg>deployed</div>
 <h1>No <em>deploy</em>,<br>no coin.</h1>
