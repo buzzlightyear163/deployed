@@ -71,7 +71,7 @@ export default handle(async (req) => {
   const results = [];
   for (const k of cases) {
     try {
-      const out = await buildLaunch({ owner, name: "Deployed Test", symbol: "DTEST", uri: "https://example.com/meta.json", ...k }, { mint: Keypair.generate(), skipTicker: true, skipBuild: true });
+      const out = await buildLaunch({ owner, name: "Deployed Test", symbol: "DTEST", uri: "https://example.com/meta.json", program: EXAMPLE.program, repo: EXAMPLE.repo, app: EXAMPLE.app, ...k }, { mint: Keypair.generate(), skipTicker: true, skipBuild: true });
       const sim = await conn.simulateTransaction(out.tx, { sigVerify: false, replaceRecentBlockhash: true, commitment: "processed" });
       results.push({
         label: k.label,
