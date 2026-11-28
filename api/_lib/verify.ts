@@ -20,7 +20,7 @@ async function blockTime(slot: number | null): Promise<number | null> {
   }
 }
 
-export async function checkProgram(address: string, owner: string | null): Promise<ProgramCheck> {
+export async function checkProgram(address: string, owner: string | null, opts: { example?: boolean } = {}): Promise<ProgramCheck> {
   const base: ProgramCheck = {
     ok: false,
     address: String(address || "").trim(),
@@ -39,7 +39,7 @@ export async function checkProgram(address: string, owner: string | null): Promi
     return { ...base, reason: "Not a valid program address." };
   }
   base.address = pk.toBase58();
-  if (BLOCKED_PROGRAMS.has(base.address)) return { ...base, reason: "This is a core Solana program or a big protocol. Point at your own program." };
+  if (!opts.example && BLOCKED_PROGRAMS.has(base.address)) return { ...base, reason: "This is a core Solana program or a big protocol. Point at your own program." };
 
   const conn = connection();
   const acc = await conn.getAccountInfo(pk).catch(() => undefined);
@@ -240,7 +240,7 @@ export async function checkApp(raw: string, opts: { example?: boolean } = {}): P
 export async function verifyBuild(input: BuildInput, owner: string | null, opts: { example?: boolean; fresh?: boolean } = {}): Promise<BuildCheck> {
   const key = `verify:${input.program}|${parseRepo(input.repo) || input.repo}|${input.app}|${owner || ""}`;
   const run = async (): Promise<BuildCheck> => {
-    const [program, repo, app] = await Promise.all([checkProgram(input.program, owner), checkRepo(input.repo), checkApp(input.app, opts)]);
+    const [program, repo, app] = await Promise.all([checkProgram(input.program, owner, opts), checkRepo(input.repo), checkApp(input.app, opts)]);
     return { ok: program.ok && repo.ok && app.ok, at: Date.now(), owner, program, repo, app, ...(opts.example ? { example: true } : {}) };
   };
   if (opts.fresh) return run();
