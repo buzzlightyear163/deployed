@@ -4,7 +4,7 @@ Handle: @DeployedPad · Länk: https://deployed-silk.vercel.app · CA: HB7CaSPyG
 
 ## Launch (bifoga grafik/launch-video.mp4, fäst inlägget)
 
-Launch-inlägg (~1 020 tecken · vecket efter länken):
+Launch-inlägg (1 005 tecken · vecket direkt efter länken):
 ```text
 Solana put program deploys in a browser tab. A ticker without a product has no excuse left.
 
