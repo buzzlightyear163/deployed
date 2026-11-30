@@ -6,9 +6,9 @@ export const BRAND = {
   ticker: "DEPLOYED",
   tagline: "No deploy, no coin.",
   domain: "deployedpad.fun",
-  x: "https://x.com/deployedpad",
-  xHandle: "@deployedpad",
-  ca: "", // the $DEPLOYED token. TOKEN_CA in Vercel overrides it
+  x: "https://x.com/DeployedPad",
+  xHandle: "@DeployedPad",
+  ca: "HB7CaSPyGJD3wSZ65Dyy7PQQceMwnGxmZJSMd7fb1SUN", // the $DEPLOYED token. TOKEN_CA in Vercel overrides it
 };
 
 // What a launch on DEPLOYED's platform pays.

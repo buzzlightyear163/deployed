@@ -9,9 +9,10 @@ Alternativ:
 - BUILT ($BUILT) – Built first. Coin second.
 - MAINNET ($MAINNET) – Ship to mainnet, then launch.
 
-Handle: @deployedpad · @usedeployed · @deployedfun · @deployedlaunch
+Handle: @DeployedPad (vald)
 Domän (lediga 28 nov 2026): deployedpad.fun · usedeployed.fun · deployedlaunch.fun · deployedfun.xyz
-Sajten ligger nu på deployed-silk.vercel.app.
+Sajten ligger nu på deployed-silk.vercel.app. Inläggen länkar dit tills en egen domän är köpt (en länk räknas alltid som 23 tecken).
+CA: HB7CaSPyGJD3wSZ65Dyy7PQQceMwnGxmZJSMd7fb1SUN
 
 ## Kärnmening (postas inte)
 
@@ -33,7 +34,7 @@ Launchpad for teams that shipped.
 Checked before the coin exists.
 ```
 
-Visningsnamn: DEPLOYED · Webbplats: deployedpad.fun (vid launch) · Plats: Solana mainnet
+Visningsnamn: Deployed · Webbplats: deployed-silk.vercel.app (vid launch) · Plats: Solana mainnet
 
 ## Launch (bifoga grafik/launch-video.mp4)
 
@@ -44,12 +45,12 @@ Solana put program deploys in a browser tab. A ticker without a product has no e
 $DEPLOYED is live.
 A launchpad where a coin only launches if its team shipped: a program on mainnet, commits in 14 days, an app that answers.
 
-No deploy, no coin: deployedpad.fun
+No deploy, no coin: https://deployed-silk.vercel.app
 ```
 
 Svar 1, CA (71/280):
 ```text
-CA: [CA]
+CA: HB7CaSPyGJD3wSZ65Dyy7PQQceMwnGxmZJSMd7fb1SUN
 
 This is the only one.
 ```
@@ -63,7 +64,7 @@ What runs on DEPLOYED:
 - Dev-verified: launcher holds the upgrade key
 - Ship log: last commit, deploy and app status
 
-Try it: deployedpad.fun/launch
+Try it: https://deployed-silk.vercel.app/launch
 ```
 
 ## Efter launch
@@ -73,9 +74,9 @@ Try it: deployedpad.fun/launch
 Only teams that shipped can launch here.
 
 $DEPLOYED
-CA: [CA]
+CA: HB7CaSPyGJD3wSZ65Dyy7PQQceMwnGxmZJSMd7fb1SUN
 
-Program, repo and app checked live before any coin exists: deployedpad.fun
+Program, repo and app checked live before any coin exists: https://deployed-silk.vercel.app
 ```
 
 2. Dag 1–2 – ship log (243/280), bifoga skärmdump av en coin-sida när första coinen är live:
@@ -86,7 +87,7 @@ Newest commit hash, last program deploy, app status. Read again every 20 minutes
 
 The builds list sorts by last shipped, so the teams still working sit on top.
 
-See the builds: deployedpad.fun/explore
+See the builds: https://deployed-silk.vercel.app/explore
 ```
 
 3. Dag 2–3 – Dev-verified med milstolpe (232/280), bifoga build-kortet från en Dev-verified coin:
